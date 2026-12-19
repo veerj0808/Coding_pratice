@@ -1,0 +1,61 @@
+import java.io.*;
+import java.util.*;
+
+class Player
+{
+    private String name;
+    private String country;
+    private String skill;
+    
+    public Player(String name,String country,String skill)
+    {
+        this.name=name;
+        this.country=country;
+        this.skill=skill;
+    }
+    public String getName()
+    {
+        return name;
+    }
+    public String getCountry()
+    {
+        return country;
+    }
+    public String getSkill()
+    {
+        return skill;
+    }
+}
+
+class Main
+{
+    public static void displayDetails(Player player)
+    {
+        System.out.println("Player Details:");
+        System.out.println("Player Name : "+player.getName());
+        System.out.println("Country Name : "+player.getCountry());
+        System.out.println("Skill : "+player.getSkill());
+
+    }
+}
+public class Solution 
+{
+    public static void main(String[] args) 
+    {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("Enter the player name ");
+        String name = scanner.nextLine().trim();
+        
+        System.out.println("Enter the country name ");
+        String country = scanner.nextLine().trim();
+        
+        System.out.println("Enter the skill ");
+        String skill = scanner.nextLine().trim();
+        
+        Player player = new Player(name,country,skill);
+        Main.displayDetails(player);
+        
+        scanner.close();
+    }
+}
