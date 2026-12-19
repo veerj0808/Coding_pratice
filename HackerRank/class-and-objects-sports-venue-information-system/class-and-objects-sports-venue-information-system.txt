@@ -1,0 +1,33 @@
+import java.io.*;
+import java.util.*;
+
+class Venue
+{
+    String name,city;   
+    
+    void displayDetails()
+    {
+        System.out.println("Venue Details");
+        System.out.println("Venue Name : "+name);
+        System.out.println("City Name : "+city);
+    } 
+}
+
+public class Main
+{
+    public static void main(String[] args) 
+    {
+        Venue v = new Venue();
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.println("Enter the venue details");
+        String line = sc.nextLine();
+        String[] parts=line.split(",");
+        
+        v.name = parts[0].trim();
+        v.city = parts[1].trim();
+        
+        v.displayDetails();
+        sc.close();
+    }
+}
