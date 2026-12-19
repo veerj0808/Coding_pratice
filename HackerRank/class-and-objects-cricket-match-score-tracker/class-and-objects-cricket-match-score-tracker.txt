@@ -1,0 +1,37 @@
+import java.io.*;
+import java.util.*;
+
+class Innings
+{
+    String number,battingTeam;
+    Long runs;
+    
+    void displayInningsDetails()
+    {
+        System.out.println("Innings Details :");
+        System.out.println("Innings number : "+number);
+        System.out.println("BattingTeam :"+battingTeam);
+        System.out.println("Runs scored :"+runs);
+    }    
+}
+
+public class Solution 
+{
+    public static void main(String[] args) 
+    {
+        Innings i = new Innings();
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.println("Enter the innings number");
+        i.number = sc.nextLine().trim();
+        
+        System.out.println("Enter the BattingTeam");
+        i.battingTeam = sc.nextLine().trim();
+
+        System.out.println("Enter the runs scored");
+        i.runs = sc.nextLong();
+            
+        i.displayInningsDetails();    
+        sc.close();      
+    }
+}
