@@ -1,0 +1,36 @@
+import java.io.*;
+import java.util.*;
+
+class Player
+{
+    String name,country,skill;
+    
+    void displayDetails()
+    {
+        System.out.println("Player Details");
+        System.out.println("Player Name : "+name);
+        System.out.println("Country Name : "+country);
+        System.out.println("Skill : "+skill);
+    }
+}
+
+public class Main 
+{
+    public static void main(String[] args) 
+    {
+        Player p = new Player();        
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.println("Enter the player details");
+        String line = sc.nextLine();
+        String[] parts = line.split(",");
+        
+        p.name=parts[0].trim();
+        p.country=parts[1].trim();
+        p.skill=parts[2].trim();
+        
+        
+        p.displayDetails();
+        sc.close();
+    }
+}
