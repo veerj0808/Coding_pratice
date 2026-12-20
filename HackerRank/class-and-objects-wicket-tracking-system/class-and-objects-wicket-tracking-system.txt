@@ -1,0 +1,92 @@
+import java.io.*;
+import java.util.*;
+
+class Wicket {
+    private int over;
+    private int ball;
+    private String wicketType;
+    private String playerName;
+    private String bowlerName;
+
+    public Wicket() {
+    }
+
+    public Wicket(int over, int ball, String wicketType, String playerName, String bowlerName) {
+        this.over = over;
+        this.ball = ball;
+        this.wicketType = wicketType;
+        this.playerName = playerName;
+        this.bowlerName = bowlerName;
+    }
+
+    public int getOver() {
+        return over;
+    }
+
+    public int getBall() {
+        return ball;
+    }
+
+    public String getWicketType() {
+        return wicketType;
+    }
+
+    public String getPlayerName() {
+        return playerName;
+    }
+
+    public String getBowlerName() {
+        return bowlerName;
+    }
+}
+
+public class Solution {
+    private static String nextNonEmptyLine(Scanner sc) {
+        while (sc.hasNextLine()) {
+            String line = sc.nextLine().trim();
+            if (!line.isEmpty()) {
+                return line;
+            }
+        }
+        return "";
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter the number of wickets");
+        if (!sc.hasNextInt()) {
+            sc.close();
+            return;
+        }
+        int n = sc.nextInt();
+        sc.nextLine(); // consume trailing newline
+
+        Wicket[] wickets = new Wicket[n];
+
+        for (int i = 0; i < n; i++) {
+            System.out.println("Enter the details of wicket " + (i + 1));
+            String line = nextNonEmptyLine(sc);
+            String[] parts = line.split(",");
+
+            int over = parts.length > 0 ? Integer.parseInt(parts[0].trim()) : 0;
+            int ball = parts.length > 1 ? Integer.parseInt(parts[1].trim()) : 0;
+            String wicketType = parts.length > 2 ? parts[2].trim() : "";
+            String playerName = parts.length > 3 ? parts[3].trim() : "";
+            String bowlerName = parts.length > 4 ? parts[4].trim() : "";
+
+            wickets[i] = new Wicket(over, ball, wicketType, playerName, bowlerName);
+        }
+
+        System.out.println("Wicket Details");
+        for (int i = 0; i < n; i++) {
+            System.out.println("Over: " + wickets[i].getOver());
+            System.out.println("Ball: " + wickets[i].getBall());
+            System.out.println("Wicket Type: " + wickets[i].getWicketType());
+            System.out.println("Player Name: " + wickets[i].getPlayerName());
+            System.out.println("Bowler Name: " + wickets[i].getBowlerName());
+        }
+
+        sc.close();
+    }
+}
