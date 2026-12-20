@@ -1,0 +1,80 @@
+import java.io.*;
+import java.util.*;
+
+class Laptop {
+    private String brandName;
+    private String processorName;
+    private String os;
+    private long processorRange;
+    private long ram;
+
+    public Laptop(String brandName, String processorName, String os, long processorRange, long ram) {
+        this.brandName = brandName;
+        this.processorName = processorName;
+        this.os = os;
+        this.processorRange = processorRange;
+        this.ram = ram;
+    }
+
+    public void displayLaptopDetails() {
+        System.out.println("Laptop Details:");
+        System.out.println("Laptop Brand: " + brandName);
+        System.out.println("Processor Name: " + processorName);
+        System.out.println("OS: " + os);
+        System.out.println("Processor Range: " + processorRange + " bit");
+        System.out.println("Ram: " + ram + " GB");
+    }
+}
+
+public class Solution {
+    private static String nextNonEmptyLine(Scanner sc) {
+        while (sc.hasNextLine()) {
+            String line = sc.nextLine().trim();
+            if (!line.isEmpty()) {
+                return line;
+            }
+        }
+        return "";
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter the brand of the laptop:");
+        String brandName = nextNonEmptyLine(sc);
+
+        System.out.println("Enter the processor of the laptop:");
+        String processorName = nextNonEmptyLine(sc);
+
+        System.out.println("Enter the OS of the laptop:");
+        String os = nextNonEmptyLine(sc);
+
+        System.out.println("Enter the processor range of the laptop:");
+        if (!sc.hasNextLong()) {
+            System.out.println("Invalid Input");
+            sc.close();
+            return;
+        }
+        long processorRange = sc.nextLong();
+
+        System.out.println("Enter the ram size of the laptop:");
+        if (!sc.hasNextLong()) {
+            System.out.println("Invalid Input");
+            sc.close();
+            return;
+        }
+        long ram = sc.nextLong();
+
+        if (brandName.isEmpty() || processorName.isEmpty() || os.isEmpty()
+                || processorRange <= 0 || ram <= 0) {
+            System.out.println("Invalid Input");
+            sc.close();
+            return;
+        }
+
+        Laptop laptop = new Laptop(brandName, processorName, os, processorRange, ram);
+        laptop.displayLaptopDetails();
+
+        sc.close();
+    }
+}
