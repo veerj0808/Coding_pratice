@@ -4,5 +4,14 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0412-fizz-buzz/) | Easy |
 | [2235-add-two-integers](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/2235-add-two-integers/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0412-fizz-buzz/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
