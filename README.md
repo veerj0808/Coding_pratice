@@ -17,4 +17,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0412-fizz-buzz/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1672-richest-customer-wealth/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1672-richest-customer-wealth/) | Easy |
 <!---LeetCode Topics End-->
