@@ -17,10 +17,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0412-fizz-buzz/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1920-build-array-from-permutation/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1672-richest-customer-wealth/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1920-build-array-from-permutation/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
