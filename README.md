@@ -14,6 +14,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0412-fizz-buzz/) | Easy |
+| [1108-defanging-an-ip-address](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1108-defanging-an-ip-address/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
