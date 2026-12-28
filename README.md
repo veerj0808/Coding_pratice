@@ -13,6 +13,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0412-fizz-buzz/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1108-defanging-an-ip-address/) | Easy |
@@ -34,6 +35,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0242-valid-anagram/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1512-number-of-good-pairs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -43,4 +45,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0344-reverse-string/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
