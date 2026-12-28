@@ -13,6 +13,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0344-reverse-string](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0412-fizz-buzz/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1108-defanging-an-ip-address/) | Easy |
 ## Simulation
@@ -38,4 +39,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1512-number-of-good-pairs](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1512-number-of-good-pairs/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0344-reverse-string](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0344-reverse-string/) | Easy |
 <!---LeetCode Topics End-->
