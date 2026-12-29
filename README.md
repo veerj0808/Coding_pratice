@@ -25,6 +25,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0704-binary-search](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0704-binary-search/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1672-richest-customer-wealth/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1920-build-array-from-permutation/) | Easy |
@@ -49,4 +50,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0242-valid-anagram/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0704-binary-search](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
