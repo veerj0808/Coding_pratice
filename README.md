@@ -26,6 +26,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0088-merge-sorted-array/) | Easy |
+| [0283-move-zeroes](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0283-move-zeroes/) | Easy |
 | [0704-binary-search](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0704-binary-search/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1512-number-of-good-pairs/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/1672-richest-customer-wealth/) | Easy |
@@ -47,6 +48,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0088-merge-sorted-array/) | Easy |
+| [0283-move-zeroes](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/veerj0808/Coding_pratice/tree/main/LeetCode/0344-reverse-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
